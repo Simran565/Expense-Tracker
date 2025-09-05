@@ -1,0 +1,17 @@
+amount,category,description,date
+100.0,Clothes,"t-shirt, pant",2022-07-23
+500.0,Clothes,pants,2025-07-21
+100.0,Clothes,,2025-07-21
+500.0,Food,momo,2022-07-23
+600.0,Transportation,,2025-07-24
+250.0,Rent,Tinkune,2022-07-28
+985.0,Entertainment,movie,2025-07-27
+1000.0,Rent,,2025-07-28
+200.0,Entertainment,,2025-08-09
+100.0,Clothes,,2025-08-09
+25.0,Food,,2025-08-09
+500.0,Health,,2025-08-09
+100.0,Clothes,,2025-08-16
+100.0,Clothes,,2025-08-16
+100.0,Miscellaneous,,2025-08-16
+300.0,Rent,,2022-05-03
